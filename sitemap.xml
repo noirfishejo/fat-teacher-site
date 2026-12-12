@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://noirfishejo.github.io/fat-teacher-site</loc>
+<changefreq>monthly</changefreq>
+<priority>1</priority>
+</url>
+<url>
+<loc>https://noirfishejo.github.io/fat-teacher-site/stories</loc>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>https://noirfishejo.github.io/fat-teacher-site/stories/artistic-muggle</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://noirfishejo.github.io/fat-teacher-site/stories/story-1796796909737</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+<url>
+<loc>https://noirfishejo.github.io/fat-teacher-site/stories/story-1796887501543</loc>
+<changefreq>yearly</changefreq>
+<priority>0.5</priority>
+</url>
+</urlset>

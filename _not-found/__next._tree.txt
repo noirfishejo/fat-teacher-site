@@ -1,0 +1,4 @@
+:HL["/fat-teacher-site/_next/static/chunks/1eh2ro4a11j3s.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"3MKpEXqrUjDEOXGv_vebJ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
